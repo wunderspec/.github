@@ -11,6 +11,9 @@
 
 **Spec as you code** — turn Python specifications into explored state spaces.
 
+**We have temporarily closed sourced the repository.** It is too easy for AI tools to copy our ideas without attribution. If you still
+want to see the code, contact the authors.
+
 Wunderspec is a Python DSL for writing and checking protocol specifications.
 Among other tools, it includes TLA<sup>+</sup> and Lean as transpilation targets.
 
